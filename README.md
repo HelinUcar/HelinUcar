@@ -4,6 +4,11 @@ I'm a computer engineer in Ankara, working where design and code meet. I figure 
 
 [Portfolio](https://helinucar.vercel.app) · [LinkedIn](https://linkedin.com/in/helin-duygu-ucar) · [helinduyguucar@gmail.com](mailto:helinduyguucar@gmail.com)
 
+## Now
+
+- Designing and building [Clinidot](https://clinidot.com), clinic management software, at Devmatico.
+- Trying out 3D ideas for a new version of my personal site.
+
 ## Selected work
 
 <p>
@@ -19,7 +24,7 @@ I'm a computer engineer in Ankara, working where design and code meet. I figure 
 
 ## Stack
 
-<img src="assets/stack.svg" width="100%" alt="Most used: TypeScript, React, Next.js, Tailwind CSS. Also: JavaScript, Node.js, PHP, Laravel, C#, Python, MySQL, Firebase.">
+<img src="assets/stack.svg" width="100%" alt="A keyboard that types HELİN, with my tools on its keys. Most used: TypeScript, React, Next.js, Tailwind CSS. Also: JavaScript, Node.js, PHP, Laravel, C#, Python, MySQL, Firebase.">
 
 ## Open code
 
