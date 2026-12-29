@@ -1,69 +1,28 @@
-<h1 align="center">Hi, I'm Helin 👋</h1>
-<p align="center">
-  Full-Stack Developer • React / Next.js • Node.js • PHP/Laravel • MySQL/Firebase
+<img src="assets/cover.svg" width="100%" alt="Helin Duygu Uçar. I design it. I build it. Co-founder at Devmatico.">
+
+I'm a computer engineer in Ankara, working where design and code meet. I figure out what a screen should do, draw it, then build it. Before co-founding [Devmatico](https://devmatico.com/en) I built education and CRM platforms at Scholege.
+
+[Portfolio](https://helinucar.vercel.app) · [LinkedIn](https://linkedin.com/in/helin-duygu-ucar) · [helinduyguucar@gmail.com](mailto:helinduyguucar@gmail.com)
+
+## Selected work
+
+<p>
+  <a href="https://devmatico.com/en"><img src="assets/card-devmatico.webp" width="410" alt="Devmatico, live. Our studio's website and the admin panel behind it, in two languages. Next.js, TypeScript, Tailwind CSS."></a>
+  <a href="https://clinidot.com"><img src="assets/card-clinidot.webp" width="410" alt="Clinidot, in development. Clinic management software. I design it and build the website and panels. Next.js, TypeScript, Tailwind CSS."></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=700&center=true&vCenter=true&width=700&lines=I+build+web+apps+that+improve+workflows+%26+operations;CRM+%2F+Management+Platforms+%2F+Reporting+Systems;React+%7C+Next.js+%7C+Node.js+%7C+PHP+%7C+MySQL+%7C+Firebase" />
-</p>
+<img src="assets/earlier.svg" width="100%" alt="Scholege, 2023: online education platform, I built the IELTS module with automated scoring. Epply, 2023: CRM for a study abroad consultancy, I led the project. HTKSEN, 2024: company website moved from Wix to PHP. Flek Design, 2025: Shopify store in Turkish and English.">
 
-<p align="center">
-  <a href="https://linkedin.com/in/helin-duygu-ucar">LinkedIn</a> •
-  <a href="mailto:helinduyguucar@gmail.com">Mail</a> •
-  <a href="https://github.com/HelinUcar">GitHub</a>
-</p>
+## Experience and education
 
----
+<img src="assets/path.svg" width="100%" alt="2026 to now: Devmatico, co-founder. 2019 to 2025: Anadolu University, Management Information Systems. 2023 to 2024: Scholege, software engineer. 2018 to 2023: Balıkesir University, Computer Engineering. 2022: Bilişim Academy, intern. 2021 to 2022: Wrocław University of Science and Technology, Electronic and Computer Engineering. 2021: TCDD, intern.">
 
-## About me
-I’m a Computer Engineer based in Ankara. I’ve built web-based business applications (CRM, reporting, process tracking) and worked in cross-functional teams to turn operational needs into software.
+## Stack
 
-- 🎯 Focus: product-minded full-stack development (UX + scalable backend)
-- 🧩 I enjoy: workflow automation, dashboards, data-driven features
-- 🌍 Language: English (Professional)
+<img src="assets/stack.svg" width="100%" alt="Most used: TypeScript, React, Next.js, Tailwind CSS. Also: JavaScript, Node.js, PHP, Laravel, C#, Python, MySQL, Firebase.">
 
----
+## Open code
 
-## Tech Stack
-![JavaScript](https://img.shields.io/badge/JavaScript-0B0B0B?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B0B0B?style=for-the-badge&logo=typescript)
-![React](https://img.shields.io/badge/React-0B0B0B?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-0B0B0B?style=for-the-badge&logo=next.js)
-![Node.js](https://img.shields.io/badge/Node.js-0B0B0B?style=for-the-badge&logo=node.js)
-![PHP](https://img.shields.io/badge/PHP-0B0B0B?style=for-the-badge&logo=php)
-![Laravel](https://img.shields.io/badge/Laravel-0B0B0B?style=for-the-badge&logo=laravel)
-![MySQL](https://img.shields.io/badge/MySQL-0B0B0B?style=for-the-badge&logo=mysql)
-![Firebase](https://img.shields.io/badge/Firebase-0B0B0B?style=for-the-badge&logo=firebase)
-![Python](https://img.shields.io/badge/Python-0B0B0B?style=for-the-badge&logo=python)
-![C#](https://img.shields.io/badge/C%23-0B0B0B?style=for-the-badge&logo=csharp)
-
----
-
-## Featured Projects (highlights)
-- **Scholege – Online Education Platform**: IELTS module with automated scoring/reporting + operational tools (payments, lesson tracking).
-- **Epply – CRM for Study Abroad Consultancy**: task/process tracking, student monitoring.
-- **HTKSEN Website (PHP)**: migration from Wix, SEO-friendly URLs, SSL redirection.
-- **Flek Design (Shopify)**: template customization, TR/EN, brand alignment.
-- **Intelligent Blind Stick**: camera + microcontroller based assistive device.
-- **ML & Vision mini-projects**: SVM canvas guessing (Python), plate/handwriting detection (MATLAB).
-- **IoT**: Bluetooth/WiFi controlled alert device (ESP32 / Atom Lite).
-
-> If you want, I can rewrite these as “one-line impact statements” per repo.
-
----
-
-## GitHub Stats
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=HelinUcar&show_icons=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HelinUcar&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img height="160" src="https://streak-stats.demolab.com?user=HelinUcar&theme=tokyonight" />
-</p>
-
----
-
-## Contact
-- 📫 **helinduyguucar@gmail.com**
-- 🔗 LinkedIn: https://linkedin.com/in/helin-duygu-ucar
+- [**chat-app**](https://github.com/HelinUcar/chat-app) is a group chat API in PHP, Slim and SQLite.
+- [**Digit guessing**](https://github.com/HelinUcar/Guessing-numbers-are-written-on-canvas-with-python) reads the number you draw on a canvas, using an SVM in Python.
+- [**Direction alert**](https://github.com/HelinUcar/Direction-alert-controlled-by-Bluetooth-or-WiFi) is an ESP32 device you control over Bluetooth or WiFi.
