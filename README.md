@@ -24,5 +24,5 @@ I'm a computer engineer in Ankara, working where design and code meet. I figure 
 ## Open code
 
 - [**chat-app**](https://github.com/HelinUcar/chat-app) is a group chat API in PHP, Slim and SQLite.
-- [**Digit guessing**](https://github.com/HelinUcar/Guessing-numbers-are-written-on-canvas-with-python) reads the number you draw on a canvas, using an SVM in Python.
-- [**Direction alert**](https://github.com/HelinUcar/Direction-alert-controlled-by-Bluetooth-or-WiFi) is an ESP32 device you control over Bluetooth or WiFi.
+- [**SurveyFlow**](https://github.com/HelinUcar/SurveyProject) is a survey app with an admin panel and reports, in .NET, React and SQLite.
+- [**Direction alert**](https://github.com/HelinUcar/Direction-alert-controlled-by-Bluetooth-or-WiFi) is ESP32 code that reads distances from a smart cane over WiFi and vibrates as obstacles get closer.
