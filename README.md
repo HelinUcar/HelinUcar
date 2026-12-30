@@ -2,7 +2,7 @@
 
 I'm a computer engineer in Ankara, working where design and code meet. I figure out what a screen should do, draw it, then build it. Before co-founding [Devmatico](https://devmatico.com/en) I built education and CRM platforms at Scholege.
 
-[Portfolio](https://helinucar.vercel.app) · [LinkedIn](https://linkedin.com/in/helin-duygu-ucar) · [helinduyguucar@gmail.com](mailto:helinduyguucar@gmail.com)
+[Portfolio](https://helinucar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/helin-duygu-u%C3%A7ar-64043617b/) · [helinduyguucar@gmail.com](mailto:helinduyguucar@gmail.com)
 
 ## Selected work
 
